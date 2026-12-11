@@ -1,0 +1,38 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>info.gianlucacosta.aurora</groupId>
+        <artifactId>scala-base</artifactId>
+        <version>10.0.0-SNAPSHOT</version>
+    </parent>
+
+    <groupId>info.gianlucacosta.bppgame</groupId>
+    <artifactId>bppgame</artifactId>
+    <version>2.0.0-SNAPSHOT</version>
+    <packaging>jar</packaging>
+
+    <description>ScalaFX app for the Bin Packing Problem</description>
+
+    <properties>
+        <mainClass>info.gianlucacosta.bppgame.App</mainClass>
+
+        <artifactInfoDirectory>info/gianlucacosta/bppgame</artifactInfoDirectory>
+
+        <appName>BppGame</appName>
+        <copyrightYears>2017-2026</copyrightYears>
+        <copyrightHolder>Gianluca Costa</copyrightHolder>
+        <license>MIT</license>
+        <website>https://github.com/giancosta86/bpp-game</website>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>info.gianlucacosta.twobinpack</groupId>
+            <artifactId>twobinkernel</artifactId>
+            <version>4.0.0-SNAPSHOT</version>
+        </dependency>
+    </dependencies>
+</project>

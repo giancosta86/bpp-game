@@ -1,18 +1,16 @@
 package info.gianlucacosta.bppgame
 
+import info.gianlucacosta.helios.fx.app.{AppBase, AppInfo, AppMain, SplashStage}
 import javafx.stage.Stage
-
-import info.gianlucacosta.bppgame.icons.MainIcon
-import info.gianlucacosta.helios.apps.{AppInfo, AuroraAppInfo}
-import info.gianlucacosta.helios.fx.application.{AppBase, SplashStage}
-
 import scalafx.Includes._
 import scalafx.application.Platform
+
+object App extends AppMain[App](classOf[App])
 
 /**
   * Application's entry point
   */
-class App extends AppBase(AuroraAppInfo(ArtifactInfo, MainIcon)) {
+class App extends AppBase(AppInfo) {
   override def startup(appInfo: AppInfo, splashStage: SplashStage, primaryStage: Stage): Unit = {
     Platform.runLater {
       primaryStage.scene =

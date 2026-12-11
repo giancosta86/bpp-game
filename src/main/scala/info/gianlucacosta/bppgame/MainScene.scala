@@ -3,9 +3,8 @@ package info.gianlucacosta.bppgame
 import java.io.{BufferedReader, FileReader}
 import java.util.UUID
 import javafx.stage.Stage
-
-import info.gianlucacosta.helios.apps.AppInfo
 import info.gianlucacosta.helios.fx.Includes._
+import info.gianlucacosta.helios.fx.app.AppInfo
 import info.gianlucacosta.helios.fx.dialogs.about.AboutBox
 import info.gianlucacosta.helios.fx.dialogs.{Alerts, InputDialogs}
 import info.gianlucacosta.twobinpack.core._
