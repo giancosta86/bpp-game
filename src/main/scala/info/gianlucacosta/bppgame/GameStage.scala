@@ -1,7 +1,7 @@
 package info.gianlucacosta.bppgame
 
 import javafx.scene.layout.BorderPane
-import info.gianlucacosta.helios.fx.Includes._
+import info.gianlucacosta.helios.fx.stage.StageOps._
 import info.gianlucacosta.helios.fx.app.AppInfo
 import info.gianlucacosta.helios.fx.dialogs.InputDialogs
 import info.gianlucacosta.helios.fx.scene.fxml.FxmlScene

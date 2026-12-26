@@ -3,7 +3,6 @@ package info.gianlucacosta.bppgame
 import java.io.{BufferedReader, FileReader}
 import java.util.UUID
 import javafx.stage.Stage
-import info.gianlucacosta.helios.fx.Includes._
 import info.gianlucacosta.helios.fx.app.AppInfo
 import info.gianlucacosta.helios.fx.dialogs.about.AboutBox
 import info.gianlucacosta.helios.fx.dialogs.{Alerts, InputDialogs}
@@ -21,6 +20,7 @@ import scalafx.scene.input.MouseEvent
 import scalafx.scene.layout.{BorderPane, VBox}
 import scalafx.scene.text.{Font, FontWeight, TextAlignment}
 import scalafx.stage.FileChooser
+import info.gianlucacosta.helios.fx.stage.FileChooserOps._
 
 private object MainScene {
   private val DefaultButtonWidth =

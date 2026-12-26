@@ -7,9 +7,10 @@ import javafx.scene.Node
 import javafx.scene.control.ScrollPane.ScrollBarPolicy
 import javafx.stage.Stage
 
-import info.gianlucacosta.helios.fx.Includes._
+import info.gianlucacosta.helios.fx.stage.FileChooserOps._
+import info.gianlucacosta.helios.fx.scene.NodeOps._
 import info.gianlucacosta.helios.fx.dialogs.Alerts
-import info.gianlucacosta.twobinpack.core.{FrameMode, Problem, Solution}
+import info.gianlucacosta.twobinpack.core.{Problem, Solution}
 import info.gianlucacosta.twobinpack.io.FileExtensions
 import info.gianlucacosta.twobinpack.io.bpp.{BppProblemWriter, BppSolutionWriter}
 import info.gianlucacosta.twobinpack.rendering.frame.Frame
