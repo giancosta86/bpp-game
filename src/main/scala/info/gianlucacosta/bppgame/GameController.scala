@@ -254,7 +254,7 @@ private class GameController {
           val problemWriter =
             new BppProblemWriter(
               new FileWriter(
-                problemFile
+                problemFile.toFile
               )
             )
 
@@ -295,7 +295,7 @@ private class GameController {
       val solutionWriter =
         new BppSolutionWriter(
           new FileWriter(
-            solutionFile
+            solutionFile.toFile
           )
         )
 
@@ -327,7 +327,9 @@ private class GameController {
       frameOption().foreach(frame => {
         try {
           val imageOutputStream =
-            new FileOutputStream(solutionImageFile)
+            new FileOutputStream(
+              solutionImageFile.toFile
+            )
 
           try {
             axesPane.exportAsImage(imageOutputStream)

@@ -373,7 +373,7 @@ private class MainScene(appInfo: AppInfo, primaryStage: Stage) extends Scene {
           new BppProblemReader(
             new BufferedReader(
               new FileReader(
-                problemFile
+                problemFile.toFile
               )
             )
           )
