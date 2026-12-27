@@ -5,16 +5,18 @@
 
     <parent>
         <groupId>info.gianlucacosta.aurora</groupId>
-        <artifactId>scala-base</artifactId>
+        <artifactId>scala-base-giancosta86</artifactId>
         <version>10.0.0-SNAPSHOT</version>
     </parent>
 
     <groupId>info.gianlucacosta.bppgame</groupId>
-    <artifactId>bppgame</artifactId>
+    <artifactId>bpp-game</artifactId>
     <version>2.0.0-SNAPSHOT</version>
     <packaging>jar</packaging>
 
     <description>ScalaFX app for the Bin Packing Problem</description>
+
+    <inceptionYear>2017</inceptionYear>
 
     <properties>
         <mainClass>info.gianlucacosta.bppgame.App</mainClass>
@@ -26,12 +28,14 @@
         <copyrightHolder>Gianluca Costa</copyrightHolder>
         <license>MIT</license>
         <website>https://github.com/giancosta86/bpp-game</website>
+
+        <github.project>bpp-game</github.project>
     </properties>
 
     <dependencies>
         <dependency>
             <groupId>info.gianlucacosta.twobinpack</groupId>
-            <artifactId>twobinkernel</artifactId>
+            <artifactId>two-bin-kernel</artifactId>
             <version>4.0.0-SNAPSHOT</version>
         </dependency>
     </dependencies>
